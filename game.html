@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>Play Game – Tic Tac Toe PWA</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <div class="card game-card">
+
+      <!-- Header -->
+      <div class="game-header">
+        <a href="index.html" class="back-link">← Home</a>
+        <h2 class="page-title">Tic Tac Toe</h2>
+      </div>
+
+      <!-- Turn indicator -->
+      <div class="turn-badge">
+        <span id="turnText">Player X's turn</span>
+      </div>
+
+      <!-- The 3×3 Board -->
+      <div class="board" id="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+      </div>
+
+      <!-- Result message (shown when game ends) -->
+      <div class="result-box" id="resultBox" style="display: none;">
+        <p id="resultText"></p>
+      </div>
+
+      <!-- Restart button -->
+      <button class="btn btn-primary" id="restartBtn">🔄 Restart Game</button>
+
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>

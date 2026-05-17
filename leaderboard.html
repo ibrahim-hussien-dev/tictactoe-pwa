@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4f46e5" />
+  <title>Leaderboard – Tic Tac Toe PWA</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/leaderboard.css" />
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <div class="card leaderboard-card">
+
+      <!-- Header -->
+      <div class="game-header">
+        <a href="index.html" class="back-link">← Home</a>
+        <h2 class="page-title">🏆 Leaderboard</h2>
+      </div>
+
+      <!-- Score rows -->
+      <div class="score-list">
+
+        <div class="score-row score-x">
+          <div class="score-label">
+            <span class="player-sym x-color">✕</span>
+            <span>Player X Wins</span>
+          </div>
+          <span class="score-value" id="xWins">0</span>
+        </div>
+
+        <div class="score-row score-o">
+          <div class="score-label">
+            <span class="player-sym o-color">○</span>
+            <span>Player O Wins</span>
+          </div>
+          <span class="score-value" id="oWins">0</span>
+        </div>
+
+        <div class="score-row score-draw">
+          <div class="score-label">
+            <span class="player-sym draw-color">⊘</span>
+            <span>Draws</span>
+          </div>
+          <span class="score-value" id="draws">0</span>
+        </div>
+
+      </div>
+
+      <!-- Actions -->
+      <div class="btn-group">
+        <button class="btn btn-danger" id="resetBtn">🗑️ Reset Scores</button>
+        <a href="game.html" class="btn btn-primary">🎮 Play Again</a>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="js/leaderboard.js"></script>
+</body>
+</html>
